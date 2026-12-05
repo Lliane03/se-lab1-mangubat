@@ -1,5 +1,3 @@
-# se-lab1-mangubat
-
 ## About me
 
 - **Name:** Angel Julliane I. Mangubat
