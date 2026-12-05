@@ -1,5 +1,5 @@
 # AI Usage Log
-
+git add AI_LOG.md
 ## Entry 1 - Week 1 Lab
 - Tool: GitHub Copilot Chat
 - What I asked: Write a Python function `average(grades)` that returns the average of a list of numbers.
