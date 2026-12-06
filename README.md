@@ -1,7 +1,7 @@
 ## About me
 
 - **Name:** Angel Julliane I. Mangubat
-- **Section:** BSCS-DS
+- **Section:** BSCS 3213L - 9413-AY226
 - **Course goal:** To pass this course.
 
 ## Project idea
